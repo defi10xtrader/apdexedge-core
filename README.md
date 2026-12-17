@@ -1,8 +1,8 @@
-# hookpulse-core (MIT)
+# apdexedge-core (MIT)
 
 Zero-dependency TypeScript primitives for **p50/p95/p99 percentiles**, **Apdex SLA scoring**, **constant-time Web Crypto HMAC-SHA256 verification**, and **SSRF URL validation**.
 
-Try the live browser workbench at [HookPulse](https://hookpulse.0x10defi-trades.workers.dev).
+Try the live browser workbench at [ApdexEdge](https://apdexedge.0x10defi-trades.workers.dev).
 
 ## Usage
 
@@ -41,4 +41,4 @@ npm test
 ```
 
 ## Want the Full Self-Hosted Worker + D1 + Alerts?
-Upgrade to the [**HookPulse Pro Edge Kit ($39)**](https://buy.stripe.com/28EaEQ6dM1dA7pL0mXawo04) for the scheduled multi-region cron monitor, rolling p95 anomaly detector, signed Slack/Discord/PagerDuty webhook notifier, Cloudflare D1 `schema.sql`, `wrangler.toml`, and GitHub Actions `sla-gate.yml` workflow.
+Upgrade to the [**ApdexEdge Pro Edge Kit ($39)**](https://buy.stripe.com/28EaEQ6dM1dA7pL0mXawo04) for the scheduled multi-region cron monitor, rolling p95 anomaly detector, signed Slack/Discord/PagerDuty webhook notifier, Cloudflare D1 `schema.sql`, `wrangler.toml`, and GitHub Actions `sla-gate.yml` workflow.

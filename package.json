@@ -1,5 +1,5 @@
 {
-  "name": "hookpulse-core",
+  "name": "apdexedge-core",
   "version": "1.0.0",
   "description": "Zero-dependency TypeScript primitives for p50/p95/p99 percentiles, Apdex SLA scoring, constant-time HMAC-SHA256 verification, and SSRF URL guards.",
   "type": "module",
